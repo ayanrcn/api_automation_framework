@@ -1,0 +1,8 @@
+{
+    "python.testing.pytestArgs": [
+        "api_requests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    "python.testing.autoTestDiscoverOnSaveEnabled": false
+}
